@@ -1,0 +1,83 @@
+{
+  "candidate": {
+    "name": "Alex Kumar",
+    "email": "alex.kumar@example.com",
+    "phone": "+91-9000000000",
+    "location": "Chennai, India",
+    "linkedin": "linkedin.com/in/alexkumar",
+    "github": "github.com/alexkumar",
+    "current_role": "Machine Learning Intern",
+    "years_of_experience": 1,
+    "education": [
+      {
+        "degree": "B.Tech Computer Science and Engineering",
+        "institution": "ABC Engineering College",
+        "graduation_year": "2027",
+        "details": "Relevant coursework: Machine Learning, Data Structures, DBMS"
+      }
+    ],
+    "skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "Flask",
+      "MySQL",
+      "Git",
+      "GitHub",
+      "Jupyter Notebook"
+    ],
+    "experience": [
+      {
+        "company": "Example Analytics",
+        "role": "Machine Learning Intern",
+        "start_date": "June 2026",
+        "end_date": "July 2026",
+        "responsibilities": [
+          "Cleaned customer data using Python and Pandas",
+          "Performed exploratory data analysis",
+          "Trained a Random Forest model for customer churn prediction"
+        ],
+        "achievements": [],
+        "technologies": [
+          "Python",
+          "Pandas",
+          "Scikit-learn",
+          "Jupyter Notebook"
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "title": "Customer Churn Prediction",
+        "description": "Built a machine learning application that predicts whether a customer is likely to churn.",
+        "technologies": ["Python", "Pandas", "Scikit-learn", "Random Forest", "Flask"],
+        "role_or_contribution": "Developed preprocessing, model training, and Flask prediction interface.",
+        "outcomes": []
+      },
+      {
+        "title": "Hospital Management System",
+        "description": "Developed a database application for managing hospital information.",
+        "technologies": ["MySQL", "SQL"],
+        "role_or_contribution": "Designed database tables and SQL queries.",
+        "outcomes": []
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Google IT Automation with Python",
+        "issuer": "Google",
+        "year": "2026",
+        "credential_id": null
+      },
+      {
+        "name": "SQL Certification",
+        "issuer": "Simplilearn",
+        "year": "2026",
+        "credential_id": null
+      }
+    ]
+  },
+  "job_description": "We are looking for an entry-level Machine Learning Engineer. The candidate should have strong Python programming skills, experience with machine learning and data preprocessing, knowledge of Pandas and NumPy, familiarity with scikit-learn, SQL, model development, and Git. Experience building ML projects and deploying models using Flask is preferred. Strong problem-solving and analytical skills are expected."
+}
